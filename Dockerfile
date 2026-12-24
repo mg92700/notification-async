@@ -1,5 +1,5 @@
 # Utilisez une image de base Java 21 basée sur Debian
-FROM eclipse-temurin:21-jdk
+FROM eclipse-temurin:25-jdk
 
 # Définir l'argument pour le fichier JAR
 ARG JAR_FILE=target/*.jar
